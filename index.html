@@ -1,33 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <!-- Daisy UI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Add-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+
 </head>
-<body>
-    <h1>Yes You are Working</h1>
-    <h1>Yes You are Working</h1>
-    <h1>Yes You are Working</h1>
-    <h1>Yes You are Working</h1>
-    <h1>Yes You are Working</h1>
-            <div>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
-                <h1>You are correct </h1>
+
+<body class="max-w-screen-xl mx-auto px-2 md:px-2 mt-6">
+
+    <!-- Nav Bar Start-->
+    <div>
+        <nav class="w-full h-24 bg-green-100 p-4">
+        <div class="flex flex-row justify-between">
+            <button class="btn text-lg">Blog</button>
+            <p class=" flex items-center justify-center font-bold text-xl">
+                <i class="fas fa-hand-holding-dollar"></i> Donate Bangladesh </p>
+            <div class="flex flex-row justify-center items-center">
+                <p class="ml-2 text-xl"><i class="fas fa-coins"></i></p>
+                <p class=" text-lg font-bold mr-2 ml-2">4500</p>
+                <p class=" text-lg font-bold">BDT</p>
             </div>
+        </div>
+    </nav>
+    <!-- Nav Button Section Start -->
+    <div class="flex items-center justify-center mt-12">
+        <button class="btn font-poppins text-lg">Donation</button>
+        <button class="btn font-poppins text-lg ml-2">History</button>
+    </div>
+    </div>
+    <!-- Nav Button Section End -->
+    <!-- Nav Bar End-->
+    <main class="max-w-screen-lg mx-auto px-2 md:px-2 mt-3">
+        <!-- Card One Start -->
+        <div>
+            <div class="card card-side bg-base-100 shadow-sm">
+                <figure class="w-6/12">
+                    <img class="m-2" src="./images/hos.jpg" alt="Flood" />
+                </figure>
+                <div class="card-body w-6/12">
+                    <p class="card-title"> 0 BDT<i class="fas fa-coins"></i></p>
+                    <h1 class="text-xl font-bold">July Student Protests: A Call for Justice and Reform</h1>
+                    <p class="text-sm">In July, students across Bangladesh united in mass protests demanding safer
+                        roads, justice, and accountability following incidents of corruption and mismanagement. The
+                        movement quickly spread nationwide, fueled by social media and a shared frustration with
+                        systemic issues. Peaceful yet powerful, their voices echoed a generation’s demand for change.
+                    </p>
+                    <div class="card-actions justify-end flex flex-col">
+                        <input class="w-full p-2 border border-gray-200 rounded-md" type="text"
+                            placeholder="Donate Amount Here" required autocomplete="off">
+                        <button class="btn btn-primary w-full text-lg">Donate Here</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Card One End -->
+        <!-- Card Two Start -->
+        <div>
+            <div class="card card-side bg-base-100 shadow-sm mt-3">
+                <figure class="w-6/12">
+                    <img class="m-2" src="./images/hospital.jpg" alt="Flood" />
+                </figure>
+                <div class="card-body w-6/12">
+                    <p class="card-title"> 0 BDT<i class="fas fa-coins"></i></p>
+                    <h1 class="text-xl font-bold">July Student Protests: A Call for Justice and Reform</h1>
+                    <p class="text-sm">The protests highlighted the urgency of addressing student safety, educational
+                        reform, and government transparency. Despite facing tear gas, arrests, and internet blackouts,
+                        students remained resilient. Their courage inspired widespread public support and international
+                        attention, signaling that Bangladesh's youth are not just future leaders—they are today's
+                        changemakers, standing up for their rights.</p>
+                    <div class="card-actions justify-end flex flex-col">
+                        <input class="w-full p-2 border border-gray-200 rounded-md" type="text"
+                            placeholder="Donate Amount Here" required autocomplete="off">
+                        <button class="btn btn-primary w-full text-lg">Donate Here</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Card Two End -->
+        <!-- Card Three Start -->
+        <div>
+            <div class="card card-side bg-base-100 shadow-sm mt-3">
+                <figure class="w-6/12">
+                    <img class="m-2" src="./images/imgone.jpg" alt="Flood" />
+                </figure>
+                <div class="card-body w-6/12">
+                    <p class="card-title"> 0 BDT<i class="fas fa-coins"></i></p>
+                    <h1 class="text-xl font-bold">Donate For flooding in Noakhali, Bangladesh</h1>
+                    <p class="text-sm">Severe flooding has impacted thousands in Noakhali, Bangladesh, destroying homes,
+                        crops, and vital infrastructure. Families are stranded, lacking clean water, food, and shelter.
+                        Your urgent support can provide emergency relief and hope. Stand with Noakhali—help us rebuild
+                        lives and bring safety to those affected by this natural disaster.</p>
+                    <div class="card-actions justify-end flex flex-col">
+                        <input class="w-full p-2 border border-gray-200 rounded-md" type="text"
+                            placeholder="Donate Amount Here" required autocomplete="off">
+                        <button class="btn btn-primary w-full text-lg">Donate Here</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Card Three End -->
+        <!-- Card Four Start -->
+        <div>
+            <div class="card card-side bg-base-100 shadow-sm mt-3 mb-3">
+                <figure class="w-6/12">
+                    <img class="m-2" src="./images/download.jpg" alt="Flood" />
+                </figure>
+                <div class="card-body w-6/12">
+                    <p class="card-title"> 0 BDT<i class="fas fa-coins"></i></p>
+                    <h1 class="text-xl font-bold">Donate For At Feni, Bangladesh</h1>
+                    <p class="text-sm">Help make a difference in Feni, Bangladesh. Your donation supports families in
+                        need, providing access to food, education, clean water, and healthcare. Every contribution—big
+                        or small—creates real impact. Join us in building a brighter future for the people of Feni.
+                        Together, we can bring hope and change lives.</p>
+                    <div class="card-actions justify-end flex flex-col">
+                        <input class="w-full p-2 border border-gray-200 rounded-md" type="text"
+                            placeholder="Donate Amount Here" required autocomplete="off">
+                        <button class="btn btn-primary w-full text-lg">Donate Here</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Card Four End -->
+    </main>
+
 </body>
+
 </html>
