@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <!-- Daisy UI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Add-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="max-w-screen-xl mx-auto px-2 md:px-2 mt-6">
+
+    <!-- Nav Bar Start-->
+    <div>
+        <nav class="w-full h-24 bg-green-100 p-4">
+            <div class="flex flex-row justify-between">
+                <button id="backButton" class="btn text-lg">Home</button>
+                <p class=" flex items-center justify-center font-bold text-xl">
+                    <i class="fas fa-hand-holding-dollar"></i> Donate Bangladesh
+                </p>
+                <div class="flex flex-row justify-center items-center">
+                    <p class="ml-2 text-xl"><i class="fas fa-coins"></i></p>
+                    <p class=" text-lg font-bold mr-2 ml-2">4500</p>
+                    <p class=" text-lg font-bold">BDT</p>
+                </div>
+            </div>
+        </nav>
+        <!-- Nav Bar End -->
+        <div class="card bg-base-100 shadow-sm mt-3 mb-3">
+            <h1 class="font-extrabold text-3xl p-2 font-serif w-full">Important FAQ ?</h1>
+
+            <!-- Accordion 1 -->
+            <div class="card bg-base-100 shadow-sm mt-3 p-2">
+                <h1 id="accordion-1" data-panel="panel-1" onclick="toggleAccordion(this)"
+                    class="w-full text-2xl font-semibold cursor-pointer">
+                    What is the Document Object Model (DOM)?
+                </h1>
+                <p id="panel-1" class="p-3 hidden">
+                    The Document Object Model (DOM) is a programming interface provided by the browser that allows
+                    JavaScript (or other languages) to interact with and manipulate HTML and CSS content on a web page.
+                    Think of the DOM as a tree-like structure where every part of your web page — elements like images,
+                    forms, etc. — are represented as objects in a hierarchy.
+                </p>
+            </div>
+
+            <!-- Accordion 2 -->
+            <div class="card bg-base-100 shadow-sm mt-3 p-2">
+                <h1 id="accordion-2" data-panel="panel-2" onclick="toggleAccordion(this)"
+                    class="w-full text-2xl font-semibold cursor-pointer">
+                    What is JavaScript?
+                </h1>
+                <p id="panel-2" class="p-3 hidden">
+                    JavaScript is a programming language used to make web pages interactive. It can update content,
+                    control multimedia, animate images, and much more.
+                </p>
+            </div>
+
+            <!-- Accordion 3 -->
+            <div class="card bg-base-100 shadow-sm mt-3 p-2">
+                <h1 id="accordion-3" data-panel="panel-3" onclick="toggleAccordion(this)"
+                    class="w-full text-2xl font-semibold cursor-pointer">
+                    What is an HTML Element?
+                </h1>
+                <p id="panel-3" class="p-3 hidden">
+                    An HTML element is a single component of an HTML document, consisting of a start tag, content, and
+                    an end tag.
+                </p>
+            </div>
+
+            <!-- Accordion 4 -->
+            <div class="card bg-base-100 shadow-sm mt-3 p-2">
+                <h1 id="accordion-4" data-panel="panel-4" onclick="toggleAccordion(this)"
+                    class="w-full text-2xl font-semibold cursor-pointer">
+                    What is CSS?
+                </h1>
+                <p id="panel-4" class="p-3 hidden">
+                    CSS stands for Cascading Style Sheets. It’s used to style HTML elements — setting colors, fonts,
+                    layouts, and more.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="backbtn.js"></script>
+<script src="commonFunction.js"></script>
+
+
+</html>
